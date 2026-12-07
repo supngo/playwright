@@ -1,0 +1,24 @@
+{
+  "name": "playwright-sample",
+  "version": "1.0.0",
+  "description": "Playwright + TypeScript starter project",
+  "scripts": {
+    "test": "bddgen && playwright test",
+    "test:chromium": "bddgen && playwright test --project=chromium",
+    "test:headed": "bddgen && playwright test --project=chromium --headed",
+    "test:ui": "bddgen && playwright test --ui",
+    "report": "playwright show-report",
+    "codegen": "playwright codegen http://localhost:3000",
+    "app": "node demo-app/server.js",
+    "typecheck": "tsc",
+    "bddgen": "bddgen"
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "playwright-bdd": "^9.2.1",
+    "typescript": "^7.0.2"
+  },
+  "private": true
+}
